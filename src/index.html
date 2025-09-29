@@ -16,17 +16,25 @@
   </head>
   <body>
     <!-- Write your HTML code here, you can delete everything withing the body tags -->
-    <div class="container-fluid text-center">
-      <h1 class="mt-5">Hello Rigo!</h1>
-      <img src="./assets/img/rigo-baby.jpg" />
-      <p class="alert alert-warning mt-4">
-        If this text is <b>not</b> centered and <b>yellow</b>, you probably have
-        an error
-      </p>
-      <div class="fixed-bottom p-4">
-        Made with ❤️ by
-        <a href="https://www.4geeksacademy.com">4Geeks Academy</a>
+    <div id="card" style="width: 20vw; height: 30vw;">
+      <img id="top-icon" src="https://uxwing.com/wp-content/themes/uxwing/download/sport-and-awards/playing-card-spade-shape-icon.png" alt="pica">
+      <div id="number-cont">
+      <h1 id="number" > 8 </h1>
       </div>
+      <img id="bottom-icon" src="https://uxwing.com/wp-content/themes/uxwing/download/sport-and-awards/playing-card-spade-shape-icon.png" alt="pica"></img>
+    </div>
+    <div id="controls">
+      <button id="manual">Generar Carta</button>
+      <Button id="auto">Encender Auto-Generador </Button>
+    </div>
+    <div id="config">
+      <form>
+        <label for="height">Escoga altura</label>
+        <input type="text" id="height" name="height">
+        <label for="width">Escoga ancho</label>
+        <input type="text" id="width" name="width">
+        <input type="button" id="reset" name="reset" value="Reset">
+      </form>
     </div>
 
     <!-- Do not delete this script tag, this is what connects your HTML with the Javascript code -->

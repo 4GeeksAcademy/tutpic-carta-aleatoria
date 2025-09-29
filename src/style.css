@@ -1,5 +1,61 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
 body{
-    background: white;
+    background: green;
+    display: flex;    
+    flex-direction: column;
+    align-items: center;
+    margin: 2vw;
+    
+    
+}
+#card{
+    background-color: white;
+    border-radius: 1vw;
+    border: solid;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+#top-icon{
+    width: 30%;
+    height: auto;
+    align-self: flex-start;
+    margin: 1vw;
+}
+#number-cont{
+    align-self: center;
+    height: 40%;
+    width: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+#number{
+    width: 10%;
+    height: auto;
+    align-self: center;
+    
+}
+#bottom-icon{
+    width: 30%;
+    margin: 1vw;
+    max-width: fit-content;
+    height: auto;
+    display: flex;
+    align-self: flex-end;
+}
+#config{
+    background-color: gray;
+    margin: 2vw;
+}
+#height{
+    margin: 1vw;
+}
+#width{
+    margin: 1vw;
+}
+#reset{
+    margin: 1vw;
 }
